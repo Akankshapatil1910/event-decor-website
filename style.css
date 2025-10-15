@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.header{
+    width: 100%;
+    height: 80px;
+    background: white;
+    box-shadow: 10px 10px 4px gray;
+    padding: 0% 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    background: whitesmoke;
+}
+.header h2{
+    color: transparent;
+    background: linear-gradient(280deg,#ff6ec4,#7873f5);
+    background-clip: text;
+    animation: check1 linear infinite 2s;
+}
+@keyframes check1{
+    0%{
+        color: transparent;
+        background: linear-gradient(280deg,#ff6ec4,#7873f5);
+        background-clip: text;
+    }
+    100%{
+        color: transparent;
+        background: linear-gradient(280deg,#7873f5,#ff6ec4);
+        background-clip: text;
+    }
+}
+.header .links{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 30px;
+}
+.header .links a{
+    text-decoration: none;
+    color: #333;
+    transition: all ease-in 0.25s;
+    position:relative ;
+}
+.header .links a::after{
+    content: '';
+    position: absolute;
+    width: 0%;
+    background: linear-gradient(210deg,black);
+    height: 5px;
+    left: 0;
+    bottom: -10px;
+    border-radius: 5px;
+    transition: all ease-in 0.2s;
+}
+.header .links a:hover:after{
+    width: 100%;
+}
+.offer{
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(280deg,#ff6ec4,#7873f5);
+    display: grid;
+    place-content: center;
+    position: sticky;
+    top: 80px;
+
+}
+.header .links a:hover{
+    color: blue;
+}
+.homepage{
+    width: 100%;
+    height: 550px;
+    /* border: 1px solid red; */
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5%;
+    
+}
+.homepage .content,
+.homepage .bg{
+    width: 50%;
+    height: 100%;
+}
+.homepage .bg{
+    background: url('https://thumbs.dreamstime.com/b/event-management-business-background-chalkboard-wooden-176007384.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+}
+.homepage .content{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 1.5em;
+}
+.homepage .content p{
+    line-height: 30px;
+    padding-right: 50px;
+    text-align: justify;
+}
+.homepage .content button{
+    padding: 8px 15px;
+    border: 2px solid #444;
+    color: #444;
+    cursor: pointer;
+    outline: none;
+    border-radius: 4px;
+    background: white;
+    font-weight: 510;
+    transition: all ease-in 0.2s;
+    
+}
+
+
+.homepage .content button:hover{
+    box-shadow: inset;
+    background-color: #444;
+    color: white;
+}
+.container{
+    width: 100%;
+    padding: 50px 5%;
+    background: whitesmoke;
+    margin-top: 1.5em;
+}
+.container .grid-container{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 1em;
+}
+.container .grid-container .card{
+    width: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8em;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.container .grid-container .card:hover{
+    box-shadow: 3px 5px 8px rgba(0, 0, 0, 0.8);
+}
+.container .grid-container p{
+    line-height: 30px;
+    padding: 10px;
+    text-align: justify;
+}
+.container .grid-container .card img{
+    width: 100%;
+    height: 150px;
+    object-fit: fill;
+}
+.center1{
+    position: fixed;
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+}
+.right-side{
+    position: fixed;
+    top: 150px;
+    right: 0;
+    padding: 8px;
+    background: black;
+    border-top-left-radius: 4px;
+    color: aliceblue;
+
+}
+.content h2{
+    font-size: xx-large;
+    color: transparent;
+    background: linear-gradient(210deg,purple,violet);
+    background-clip: text;
+    animation: check1 linear infinite 2s;
+}
+.container h2{
+    text-align: center;
+    font-size: xx-large;
+    color: transparent;
+    background: linear-gradient(210deg,green, gold);
+    background-clip: text;
+    animation: check1 linear infinite 2s;
+}
+
+ .center1{
+    position: fixed;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    top: 50%;
+    left: 50%;
+    border-radius: 15%;
+    translate: -50% -50%;
+    z-index: 10;
+    animation: rotate1 linear infinite 1s;
+}
+.center2{
+    position: fixed;
+    width: 130px;
+    height: 130px;
+    background-color: green;
+    top: 50%;
+    left: 50%;
+    border-radius: 15%;
+    translate: -50% -50%;
+    z-index: 7;
+    animation: rotate2 linear infinite 2s;
+}
+.center3{
+    position: fixed;
+    width: 160px;
+    height: 160px;
+    background-color: yellow;
+    top: 50%;
+    left: 50%;
+    border-radius: 15%;
+    translate: -50% -50%;
+    z-index: 5;
+    animation: rotate1 linear infinite 1s;
+}
+.center4{
+    position: fixed;
+    width: 190px;
+    height: 190px;
+    background-color: purple;
+    top: 50%;
+    left: 50%;
+    border-radius: 15%;
+    translate: -50% -50%;
+    z-index: 2;
+    animation: rotate2 linear infinite 2s;
+}
+@keyframes rotate1{
+    100%{rotate:360deg
+    }
+}
+@keyframes rotate2{
+    100%{rotate:-360deg
+    }
+}
